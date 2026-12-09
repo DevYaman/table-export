@@ -1,0 +1,5 @@
+# JitPack builds this library from GitHub. Java 17+ is required.
+jdk:
+  - openjdk17
+install:
+  - mvn -B -DskipTests install
